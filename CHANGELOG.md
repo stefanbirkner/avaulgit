@@ -6,6 +6,14 @@ This project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## 1.0.3 – 2026-12-02
+
+Set maximum supported Spring Boot version to 4.1.x
+
+Spring Boot 4.2 introduced a breaking change that prevents Avaulgit from working
+properly: the package of the interface `EnvironmentPostProcessor` had been
+changed. Therefore, Avaulgit cannot be used by Spring Boot 4.2 or later.
+
 ## 1.0.2 – 2025-04-15
 
 Support encrypted secrets in lists

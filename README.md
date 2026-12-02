@@ -66,12 +66,12 @@ Maven, please add
     <dependency>
       <groupId>com.github.stefanbirkner</groupId>
       <artifactId>avaulgit</artifactId>
-      <version>1.0.2</version>
+      <version>1.0.3</version>
     </dependency>
 
 to your `pom.xml`. If you're using Gradle, please add
 
-    implementation 'com.github.stefanbirkner:avaulgit:1.0.2'
+    implementation 'com.github.stefanbirkner:avaulgit:1.0.3'
 
 to your `build.gradle` file.
 

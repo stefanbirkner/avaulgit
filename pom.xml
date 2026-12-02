@@ -9,7 +9,7 @@
   </parent>
 
   <artifactId>avaulgit</artifactId>
-  <version>1.0.2</version>
+  <version>1.0.3</version>
   <packaging>jar</packaging>
 
   <name>Avaulgit</name>
@@ -40,7 +40,9 @@
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot</artifactId>
-      <version>[3.0.0,)</version>
+      <!-- org.springframework.boot.env.EnvironmentPostProcessor was removed in
+      Spring Boot 4.2 -->
+      <version>[3.0.0,4.2.0-M1)</version>
     </dependency>
     <dependency>
       <groupId>org.yaml</groupId>
