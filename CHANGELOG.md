@@ -6,6 +6,16 @@ This project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## 2.0.0 – 2026-12-03
+
+Support Spring Boot 4.2
+
+In Spring Boot 4.2 the legacy interface
+`org.springframework.boot.env.EnvironmentPostProcessor` was removed. Avaulgit
+now implements the interface
+`org.springframework.boot.EnvironmentPostProcessor` that was introduced in
+Spring Boot 4.0.
+
 ## 1.0.3 – 2026-12-02
 
 Set maximum supported Spring Boot version to 4.1.x

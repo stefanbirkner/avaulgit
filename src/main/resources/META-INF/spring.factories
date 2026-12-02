@@ -1,4 +1,4 @@
 org.springframework.boot.env.PropertySourceLoader=\
   com.github.stefanbirkner.avaulgit.YamlPropertySourceLoaderWithAnsibleVaultSupport
-org.springframework.boot.env.EnvironmentPostProcessor=\
+org.springframework.boot.EnvironmentPostProcessor=\
   com.github.stefanbirkner.avaulgit.VaultProcessor
