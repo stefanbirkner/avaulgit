@@ -66,14 +66,29 @@ Maven, please add
     <dependency>
       <groupId>com.github.stefanbirkner</groupId>
       <artifactId>avaulgit</artifactId>
-      <version>1.0.3</version>
+      <version>2.0.0</version>
     </dependency>
 
 to your `pom.xml`. If you're using Gradle, please add
 
-    implementation 'com.github.stefanbirkner:avaulgit:1.0.3'
+    implementation 'com.github.stefanbirkner:avaulgit:2.0.0'
 
 to your `build.gradle` file.
+
+Users who are still using Spring Boot 3.x have to use version 1.0.3 of Avaulgit.
+Everything else is the same, but the dependency version is different:
+
+    <dependency>
+      <groupId>com.github.stefanbirkner</groupId>
+      <artifactId>avaulgit</artifactId>
+      <version>1.0.3</version>
+    </dependency>
+
+for Maven or
+
+    implementation 'com.github.stefanbirkner:avaulgit:1.0.3'
+
+for Gradle.
 
 ### 3. Provide the Vault Password at Runtime
 
