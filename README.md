@@ -18,7 +18,7 @@ repositories and/or container images, which are one of the top 10 security risks
 
 Avaulgit is published under the
 [Apache License, Version 2.0](https://opensource.org/license/apache-2-0). It
-requires at least Java 17 and Spring Boot 3.
+requires at least Java 17 and Spring Boot 4.
 
 ## Usage
 
